@@ -2,7 +2,7 @@
     <remote name="github" fetch="https://github.com/"/>
     <remote name="fd" fetch="https://gitlab.freedesktop.org/"/>
     <remote name="renesas" fetch="https://partnergitlab.renesas.solutions/"/>
-    <project path="device/epam/aosp-xenvm-trout" name="xen-troops/android_device_epam_xenvm-trout" remote="github" revision="6fd6153a5836d5aef19c1de83fe8e740a4f51b63"/> <!-- android-17-xenvm-trout-ih-main -->
+    <project path="device/epam/aosp-xenvm-trout" name="xen-troops/android_device_epam_xenvm-trout" remote="github" revision="7d2266ab4c122e88f37d86a89d7a71e78c76ae64"/> <!-- android-17-xenvm-trout-ih-main -->
     <project path="vendor/epam/gnss" name="x5h-fusion-poc/gnss_hal" remote="renesas" revision="fb2a9cbedf942c379681de13788bbd874ab4e9fe"/> <!-- android-17.0.0_r1-main -->
     <project path="vendor/epam/lisot" name="xen-troops/lisot" remote="github" revision="2914ee59c836435f7e98720148fd2929bf0b49ba"/> <!-- main -->
     <project path="vendor/epam/scmitest" name="xen-troops/scmitest" remote="github" revision="defadf50c46ce0ba65dc574a14bdcd5bbeed8394"/> <!-- main -->
