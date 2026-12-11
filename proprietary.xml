@@ -2,4 +2,5 @@
     <remote name="rs" fetch="https://partnergitlab.renesas.solutions/"/>
     <project path="vendor/prebuilts/renesas" name="x5h-fusion-poc/gen5-prebuilts" remote="rs" revision="c7cb672c4e37d4096a1d6f5106e5f6bf88723522"/> <!-- android-fw-sdk-4.36 -->
     <project path="vendor/prebuilts/imagination" name="x5h-fusion-poc/ddk-um-bin" remote="rs" revision="2de0ae2cecd48b4a8ac21ae25e4ed545f8be59f5"/> <!-- 26.1_7036548_RTM2-android-17-main -->
+    <project path="vendor/google/gki" name="x5h-fusion-poc/vendor_google_gki" remote="rs" revision="b48ab5c049119a861475d34d4322b20ac40242ea"/> <!-- android-17-main -->
 </manifest>
