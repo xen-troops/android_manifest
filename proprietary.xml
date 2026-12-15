@@ -1,6 +1,6 @@
 <manifest>
     <remote name="rs" fetch="https://partnergitlab.renesas.solutions/"/>
-    <project path="vendor/prebuilts/imagination" name="x5h-fusion-poc/ddk-um-bin" remote="rs" revision="7ce9a063a1868e6ea2af835fbfa4a5655c46cbef"/> <!-- 26.2_RTM_7063288-android-17-main -->
+    <project path="vendor/prebuilts/imagination" name="x5h-fusion-poc/ddk-um-bin" remote="rs" revision="13eec9d9acb94efd102014a3d17e5b3ae417166d"/> <!-- 26.2_RTM_7063288-android-17-sdv-main -->
     <project path="vendor/hwc" name="x5h-fusion-poc/hwc" remote="rs" revision="8b0e0215bc8e3ab6e514f6ff7a4aef8d3e82f678"/> <!-- android17-release-xt -->
     <project path="vendor/prebuilts/renesas" name="x5h-fusion-poc/gen5-prebuilts" remote="rs" revision="2838c607ea5c920d7315d15c0e6e9e6b07f2584e"/> <!-- android-17-sdv-out-handover -->
 </manifest>
