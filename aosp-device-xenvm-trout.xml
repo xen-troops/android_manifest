@@ -12,5 +12,5 @@
     <project path="vendor/optee/optee_test" name="xen-troops/optee_test" remote="github" revision="220c12c9dcc52c96aabea92beee1845a3f7d00d5"/> <!-- renesas/rcar-gen5_4.11.0-xt -->
     <project path="vendor/renesas/camera2" name="x5h-fusion-poc/camera2hal" remote="renesas" revision="3afac11656e3abb54cf482b29d9293ea45afc5d7"/> <!-- android-17-main -->
     <remove-project name="platform/external/v4l2_codec2"/>
-    <project path="external/v4l2_codec2" name="x5h-fusion-poc/external_v4l2_codec2" remote="renesas" revision="0666dc57651e138bbc535f3ed6e7b2e95bfeb0d3"/>
+    <project path="external/v4l2_codec2" name="x5h-fusion-poc/external_v4l2_codec2" remote="renesas" revision="34837242ca652759b26d5585963020c28eebe6d8"/>
 </manifest>
