@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <include name="aosp.xml" />
+
+  <remote name="github" fetch="https://github.com/"/>
+  <remote name="rs" fetch="https://partnergitlab.renesas.solutions/x5h-fusion-poc/"/>
+  <remote name="ext" fetch="https://gitlab-ext.renesas.com/"/>
+
+  <!-- aosp-device-xenvm-trout.xml -->
+  <project path="device/epam/aosp-xenvm-trout" name="xen-troops/android_device_epam_xenvm-trout" remote="github" revision="android-17-xenvm-trout-ih-main"/>
+  <project path="vendor/epam/gnss" name="gnss_hal" remote="rs" revision="android-17.0.0_r1-main"/>
+  <project path="vendor/epam/lisot" name="xen-troops/lisot" remote="github" revision="main"/>
+  <project path="vendor/epam/scmitest" name="xen-troops/scmitest" remote="github" revision="main"/>
+  <project path="vendor/epam/evs" name="xen-troops/android_vendor_xen_evs" remote="github" revision="android-17-ih-main"/>
+  <project path="vendor/optee/optee_client" name="OP-TEE/optee_client" remote="github" revision="refs/tags/4.11.0"/>
+  <project path="vendor/optee/optee_os" name="xen-troops/optee_os" remote="github" revision="renesas/rcar-gen5_4.11.0-xt"/>
+  <project path="vendor/optee/optee_test" name="xen-troops/optee_test" remote="github" revision="renesas/rcar-gen5_4.11.0-xt"/>
+  <project path="vendor/renesas/camera2" name="camera2hal" remote="rs" revision="android-17-main"/>
+  <project path="vendor/renesas/android_patches" name="rcar-android/android_patches" remote="ext" revision="main">
+    <linkfile src="vendorsetup.sh" dest="vendor/renesas/vendorsetup.sh"/>
+  </project>
+  <remove-project name="platform/external/v4l2_codec2"/>
+  <project path="external/v4l2_codec2" name="external_v4l2_codec2" remote="rs" revision="main"/>
+
+  <!-- proprietary.xml -->
+  <project path="vendor/prebuilts/renesas" name="gen5-prebuilts" remote="rs" revision="android-fw-sdk-4.36"/>
+  <project path="vendor/prebuilts/imagination" name="ddk-um-bin" remote="rs" revision="26.2_RTM_7063288-android-17-main"/>
+  <project path="vendor/google/gki" name="vendor_google_gki" remote="rs" revision="android-17-main"/>
+
+</manifest>
