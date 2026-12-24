@@ -2,10 +2,10 @@
     <remote name="github" fetch="https://github.com/"/>
     <remote name="fd" fetch="https://gitlab.freedesktop.org/"/>
     <remote name="renesas" fetch="https://partnergitlab.renesas.solutions/"/>
-    <project path="device/epam/aosp-xenvm-trout" name="xen-troops/android_device_epam_xenvm-trout" remote="github" revision="dbb3380eca521a091a1c7c3438a44d97e2fa1ac0"/> <!-- android-17-xenvm-trout-ih-main -->
+    <project path="device/epam/aosp-xenvm-trout" name="xen-troops/android_device_epam_xenvm-trout" remote="github" revision="f7c72a512e15d595d5fa6c4227a0a0de764327c7"/> <!-- android-17-xenvm-trout-ih-main -->
     <project path="vendor/epam/gnss" name="x5h-fusion-poc/gnss_hal" remote="renesas" revision="fb2a9cbedf942c379681de13788bbd874ab4e9fe"/> <!-- android-17.0.0_r1-main -->
     <project path="vendor/epam/lisot" name="xen-troops/lisot" remote="github" revision="2914ee59c836435f7e98720148fd2929bf0b49ba"/> <!-- main -->
-    <project path="vendor/epam/scmitest" name="xen-troops/scmitest" remote="github" revision="defadf50c46ce0ba65dc574a14bdcd5bbeed8394"/> <!-- main -->
+    <project path="vendor/epam/scmitest" name="xen-troops/scmitest" remote="github" revision="8de2c27ab38b051de70eecda407fd7a63cf20d0f"/> <!-- main -->
     <project path="vendor/epam/evs" name="xen-troops/android_vendor_xen_evs" remote="github" revision="0fc77b6fc3ffd86cbe94daf7a321a91163f7da9d"/> <!-- android-17-ih-main -->
     <project path="vendor/optee/optee_client" name="OP-TEE/optee_client" remote="github" revision="da81fb7b30781029bc9d4acfddc7c60b08deb1f3"/> <!-- 4.11 -->
     <project path="vendor/optee/optee_os" name="xen-troops/optee_os" remote="github" revision="edd4a3f36c89eb65987680effe4bd0cd623ae102"/> <!-- renesas/rcar-gen5_4.11.0-xt -->
